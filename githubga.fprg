@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="githubga"/>
+        <attribute name="authors" value="Bobomurod"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-17 07:11:11 "/>
+        <attribute name="created" value="Qm9ib211cm9kO0RFU0tUT1AtVkZOOEwzRjsyMDI2LTEyLTE3OyIwNzoxMDo1MSAiOzMxOTc="/>
+        <attribute name="edited" value="Qm9ib211cm9kO0RFU0tUT1AtVkZOOEwzRjsyMDI2LTEyLTE3OyIwNzoxMDo1NyAiOzE7Qm9ib211cm9kO0RFU0tUT1AtVkZOOEwzRjsyMDI2LTEyLTE3OyIwNzowMTozNiAiO2dpdGh1YmdhLmZwcmc7Nzk0OQ=="/>
+        <attribute name="edited" value="Qm9ib211cm9kO0RFU0tUT1AtVkZOOEwzRjsyMDI2LTEyLTE3OyIwNzoxMToxMSAiOzE7MzMwMg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, i, sum" type="Integer" array="False" size=""/>
+            <output expression="&quot;raqam kiriting&quot;" newline="True"/>
+            <input variable="a"/>
+            <assign variable="sum" expression="0"/>
+            <for variable="i" start="1" end="a" direction="inc" step="1">
+                <if expression="i%2==0">
+                    <then>
+                        <assign variable="sum" expression="sum+i"/>
+                    </then>
+                    <else/>
+                </if>
+            </for>
+            <output expression="&quot;siz kiritgan raqamlarning juft sonlarning yig'indisi&quot; &amp; &quot; &quot; &amp; sum" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
